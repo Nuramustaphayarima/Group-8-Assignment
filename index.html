@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web Technology Assignment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="templatemo-neural-style.css" rel="stylesheet">
+
+    <style>
+           
+        .card-container{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 100px;
+            background: transparent;
+
+        }
+        
+        .card{
+            width: 325px;
+            background: #470b42a9;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 23px 22px 24px rgba(2, 2, 2, 0.938);
+            margin: 30px;
+            height: 300px;
+            border: 4px,solid ;
+
+        }
+        .card img{
+            width: 100%;
+            height: 85%;
+        
+        }
+        .card-container{
+            padding: 16px;
+            
+        }
+        .card-container h3{
+            font-size: 28px;
+            margin-bottom: 8px;
+
+        }
+        .card-container p{
+            color: #312f2f;
+            font-size: 15px;
+            line-height: 1.3;
+
+        }
+        .card-container .btn{
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: #333;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 15px;
+            color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Epic Neural Background -->
+    <div class="neural-background"></div>
+    
+    <!-- Floating Geometric Shapes -->
+    <div class="geometric-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Neural Network Lines -->
+    <div class="neural-lines">
+        <div class="neural-line"></div>
+        <div class="neural-line"></div>
+        <div class="neural-line"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="glass">
+        <nav>
+            <a href="#home" class="logo">
+                <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#e0a3ff"/>
+                            <stop offset="50%" style="stop-color:#ff69b4"/>
+                            <stop offset="100%" style="stop-color:#9370db"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="30" r="8" fill="url(#logoGradient)" opacity="0.8">
+                        <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="30" cy="60" r="6" fill="url(#logoGradient)" opacity="0.6">
+                        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="70" cy="65" r="7" fill="url(#logoGradient)" opacity="0.7">
+                        <animate attributeName="opacity" values="0.7;1;0.7" dur="1.8s" repeatCount="indefinite"/>
+                    </circle>
+                    <line x1="50" y1="30" x2="30" y2="60" stroke="url(#logoGradient)" stroke-width="2" opacity="0.6">
+                        <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+                    </line>
+                    <line x1="50" y1="30" x2="70" y2="65" stroke="url(#logoGradient)" stroke-width="2" opacity="0.6">
+                        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite"/>
+                    </line>
+                    <line x1="30" y1="60" x2="70" y2="65" stroke="url(#logoGradient)" stroke-width="2" opacity="0.6">
+                        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite"/>
+                    </line>
+                </svg>
+                GROUP 8
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features">HOME</a></li>
+                <li><a href="#showcase">Matrix</a></li>
+                <li><a href="#timeline">Evolution</a></li>
+                <li><a href="#contact">Connect</a></li>
+                <li><a href="https://example.com" target="_blank" class="external-link">External</a></li>
+</ul>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <div class="hamburger-line"></div>
+                <div class="hamburger-line"></div>
+                <div class="hamburger-line"></div>
+            </div>
+        </nav>
+        <div class="mobile-nav">
+            <a href="#features">HOME</a>
+            <a href="#showcase">Matrix</a>
+            <a href="#timeline">Evolution</a>
+            <a href="#contact">Connect</a>
+            <a href="https://example.com" target="_blank" class="external-link">External</a>
+        </div>
+    </header>
+
+    <!-- Section 1: Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-subtitle">Welcome to the Future</div>
+            <h1>GROUP 8 ASSIGNMENT</h1>
+            
+            <div class="hero-description">
+                <p>Experience the convergence of consciousness and technology through this group 8, this is group of developer,analyzers,programmer and engineers .</p>
+            </div>
+
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">99.9%</span>
+                    <span class="hero-stat-label">Experience Sync Rate</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">∞</span>
+                    <span class="hero-stat-label">Processing Power</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">0.001</span>
+                    <span class="hero-stat-label">Latency (ms)</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">24/7</span>
+                    <span class="hero-stat-label">Access any tim</span>
+                </div>
+            </div>
+            
+            <div class="cta-buttons">
+                <a href="#features" class="cta-button">Initialize Neural Link</a>
+                <a href="#showcase" class="cta-button secondary">Explore Matrix</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Diagonal Features -->
+    <section class="features" id="features">
+        <div class="features-container">
+            <h2 class="section-title">WEB TECNOLOGY </h2>
+            <div class="diagonal-grid">
+                <div class="feature-row">
+                    <div class="feature-content glass">
+                        <div class="feature-icon">🧠</div>
+                        <h3>Neural Processing</h3>
+                        <p>Advanced AI-driven interfaces that adapt to your consciousness patterns, creating personalized digital experiences that evolve with your neural pathways.</p>
+                    </div>
+                    <div class="feature-visual glass"></div>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-content glass">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Quantum Speed</h3>
+                        <p>Instantaneous data processing through quantum tunneling algorithms, delivering response times that exist outside conventional spacetime constraints.</p>
+                    </div>
+                    <div class="feature-visual glass"></div>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-content glass">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Dimensional Sync</h3>
+                        <p>Seamless synchronization across multiple reality layers, ensuring your digital presence remains consistent throughout parallel dimensions.</p>
+                    </div>
+                    <div class="feature-visual glass"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Hexagonal Showcase -->
+    <section class="showcase" id="showcase">
+        <h2 class="section-title">MATRIX PROTOCOLS</h2>
+        <div class="hexagon-container">
+            <div class="hexagon">
+                <div class="hexagon-inner glass">
+                    <div class="hexagon-icon">🔮</div>
+                    <h4>Holographic UI</h4>
+                    <p>3D interfaces projected into reality space</p>
+                </div>
+            </div>
+            <div class="hexagon">
+                <div class="hexagon-inner glass">
+                    <div class="hexagon-icon">🛡️</div>
+                    <h4>Quantum Security</h4>
+                    <p>Unbreakable encryption protocols</p>
+                </div>
+            </div>
+            <div class="hexagon">
+                <div class="hexagon-inner glass">
+                    <div class="hexagon-icon">🚀</div>
+                    <h4>Warp Navigation</h4>
+                    <p>Instant travel between data nodes</p>
+                </div>
+            </div>
+            <div class="hexagon">
+                <div class="hexagon-inner glass">
+                    <div class="hexagon-icon">💎</div>
+                    <h4>Crystal Storage</h4>
+                    <p>Infinite capacity data crystals</p>
+                </div>
+            </div>
+            <div class="hexagon">
+                <div class="hexagon-inner glass">
+                    <div class="hexagon-icon">🎯</div>
+                    <h4>Neural Targeting</h4>
+                    <p>Thought-based interaction systems</p>
+                </div>
+            </div>
+            <div class="hexagon">
+                <div class="hexagon-inner glass">
+                    <div class="hexagon-icon">⭐</div>
+                    <h4>Stellar Network</h4>
+                    <p>Galactic-scale connectivity matrix</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Timeline -->
+    <section class="timeline" id="timeline">
+        <h2 class="section-title">PROGRAMS</h2>
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content glass">
+                    <div class="timeline-year"></div>
+                    <h4>FRONTEND TOOL</h4>
+                    <ul>
+                        <li>HTML    </li>
+                        <li>CSS</li>
+                        <li>JS</li>
+                    </ul>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content glass">
+                    <div class="timeline-year"></div>
+                    <h4>HOW TO BUILD RESPONSIVE WEB</h4>
+                    <p>Built with pure HTML/CSS and vanilla JavaScript, it offers smooth scrolling, mobile-responsive navigation with hamburger menu, parallax effects, and dynamic visual elements that respond to user interaction.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content glass">
+                    <div class="timeline-year"></div>
+                    <h4>PROGRAMMING TOOL</h4>
+                    <p> PROGRAMMING is use to solving problems,creating website,applications, gaming and platforms.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content glass">
+                    <div class="timeline-year">list</div>
+                    <h4>list of PROGRAMMING LANGUAGE</h4>
+                   <ol>
+                    <li>pyton</li>
+                    <li>ruby</li>
+                    <li>java</li>
+                    <li>c</li>
+                    <li>c++</li>
+                    <li>c#</li>
+                    <li>JavaScript</li>
+
+
+                   </ol>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+        </div>
+    </section>
+    <div class="card-container">
+        <div class="card">
+         <img src="AISHA ABDUSSALAM.jpg" alt="" srcset="">
+         <div class="card-content">
+             <h3>AISHA ABDUSSALAM</h3>
+         </div>
+        </div>
+        <div class="card">
+         <img src="AISHA BALA.jpg" alt="" srcset="">
+         <div class="card-content">
+             <h3>AISHA BALA</h3>
+         </div>
+        </div>
+        <div class="card">
+         <img src="KUDRAT.jpg" alt="" srcset="">
+         <div class="card-content">
+             <h3>KUDIRAT UMAR HUSSAINI</h3>
+            
+         </div>
+        </div>
+        <div class="card">
+         <img src="MagazinePic-01-2.3.001-bigpicture_01_5.jpg" alt="" srcset="">
+         <div class="card-content">
+             <h3>0GUNLANA DEBORAH</h3>
+            
+         </div>
+        </div>
+        <div class="card">
+         <img src="MagazinePic-01-2.3.001-bigpicture_01_5.jpg" alt="" srcset="">
+         <div class="card-content">
+             <h3>MICHAEL OGUNTOLA</h3>
+            
+         </div>
+        </div>
+        <div class="card">
+         <img src="MagazinePic-01-2.3.001-bigpicture_01_5.jpg" alt="" srcset="">
+         <div class="card-content">
+             <h3>AIMAN ABUBAKAR</h3>
+            
+         </div>
+        </div>
+        </div>
+        <div>
+            <h1 style="text-align: center;font-size: 60px;color: rgb(0, 191, 255);"><b>video and Audio</b></h1>
+            <video src="Video7.mp4" controls >
+                <source media="(min-width:50% )" srcset="" type="video/mp4">
+            </video>
+         <h1>audio</h1>
+         <audio src="" controls>
+            <source sizes="30px" srcset="" type="image/mp3">
+         </audio>
+        </div>
+<hr>
+        <div>
+            <h1 style="text-align: center;">table:differnt programming</h1>
+            <table border="border:3px,solid black" style="color: white; text-align: center;margin-left: auto;margin-right: auto; ">
+                <thead>
+                    <tr>
+                        <th>LANGUAGE</th>
+                        <th>paradigm</th>
+                        <th>typing</th>
+                        <th>first appeared</th>
+                    </tr>
+
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>pyton</td>
+                        <td>multi-pradigm (procedural,oop,functional)</td>
+                        <td>dynamc,strong</td>
+                        <td>web, scripting, data science,ml,automation</td>
+                        <td>1991</td>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>event-driven,functional,oop</td>
+                            <td>dynamc, weak/duck</td>
+                            <td>web front-end,back-end (node.js),mobile</td>
+                            <td>1995</td>
+
+
+                        </tr>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    <!-- Section 5: Contact -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info glass">
+                <h3>TEAM CONNECTION</h3>
+                <p>Ready to interface with the future? Our special TEAMS are standing by to guide you through programming</p>
+                <p>Connect through the dimensional gateway and let us initialize your journey into the digital consciousness matrix.</p>
+                
+                <div class="social-links">
+                    <a href="#" class="glass">📡</a>
+                    <a href="https://youtube.com/@nuramustaphayarima?si=ps83rPAbzvXTQnZe class="glass">🌐</a>
+                    <a href="+2349065840689" class="#">💬</a>
+                    <a href="nuramustaphayarima28@gmail.com" class="glass">📨</a>
+                </div>
+            </div>
+            
+            <div class="contact-form glass">
+                <div class="form-group">
+                    <input type="text" placeholder="(Name)" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="(Email)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="M(Subject)" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="(Message)" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">SEND</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#features">NMY Networks</a>
+                <a href="#showcase">Matrix Protocols</a>
+                <a href="#timeline">Evolution</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Documentation</a>
+                <!-- Add external links -->
+    			<a href="https://nuramustaphayarima.github.io/Yarima/signup.html" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 Engr.Nura Mustapha Yarima.</p>
+            </div>
+            <div class="footer-design">
+                Design: <a href="https://nura-mustapha-yarima.hopp.site" rel="">More project</a> | 
+                Enhanced by NMYARIMA DEV | 
+                <a href="#">Framework</a>
+            </div>
+        </div>
+    </footer>
+<script src="templatemo-neural-scripts.js"></script>
+</body>
+</html>
